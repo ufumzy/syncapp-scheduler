@@ -1,0 +1,34 @@
+{
+  "name": "syncapp",
+  "version": "1.0.0",
+  "description": "Intelligent background sync scheduler with tray integration.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.ufumzy.syncapp",
+    "productName": "SyncApp",
+    "files": [
+      "main.js",
+      "renderer/**/*",
+      "icon.png"
+    ],
+    "extraResources": [
+      {
+        "from": "dist/sync_service.exe",
+        "to": "sync_service.exe"
+      }
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "icon.png"
+    }
+  }
+}

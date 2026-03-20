@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyncApp</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="title-bar">
+            <div class="drag-region">
+                <span>SyncApp</span>
+            </div>
+            <div class="window-controls">
+                <button id="minimize-btn" title="Minimize">－</button>
+                <button id="close-btn" title="Hide to Tray">✕</button>
+            </div>
+        </header>
+
+        <main class="content">
+            <nav class="sidebar">
+                <button class="nav-item active" data-tab="settings">
+                    <span class="icon">⚙</span> Settings
+                </button>
+                <button class="nav-item" data-tab="history">
+                    <span class="icon">📜</span> History
+                </button>
+            </nav>
+
+            <section class="panels">
+                <div id="settings-panel" class="panel active">
+                    <h2>Sync Configuration</h2>
+                    <p class="subtitle">Set your synchronization parameters below.</p>
+                    
+                    <div class="form-group">
+                        <label>Sync Targets & Schedules (Max 200)</label>
+                        <div id="url-list-container" class="url-list-container"></div>
+                        <button id="add-url-btn" class="secondary-btn">+ Add New Sync</button>
+                    </div>
+
+                    <div class="actions">
+                        <button id="save-settings-btn" class="primary-btn">Save Configuration</button>
+                        <span id="save-msg" class="success-msg"></span>
+                    </div>
+                </div>
+
+                <div id="history-panel" class="panel">
+                    <h2>Sync History</h2>
+                    <p class="subtitle">Last 100 synchronization events.</p>
+                    <div class="history-list-wrapper">
+                        <table class="history-table">
+                            <thead>
+                                <tr>
+                                    <th>Timestamp</th>
+                                    <th>Status</th>
+                                    <th>Duration</th>
+                                    <th>URL</th>
+                                </tr>
+                            </thead>
+                            <tbody id="history-list"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <div class="footer-content">
+                <span>Developed by <strong>ufumzy</strong></span>
+                <span class="separator">|</span>
+                <a href="#" id="github-link">https://github.com/ufumzy</a>
+            </div>
+        </footer>
+    </div>
+    <script src="ui.js"></script>
+</body>
+</html>
