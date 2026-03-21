@@ -1,30 +1,27 @@
-# SyncApp - Intelligent Background Scheduler
+# 🚀 SyncApp - Intelligent Background Scheduler
 
-SyncApp is a lightweight, visual desktop application designed to handle background synchronization tasks for multiple URLs. It combines the power of an Electron frontend with a multi-threaded Python backend.
+[![Build Status](https://img.shields.io/badge/Build-v1.0.0-blue.svg)](https://github.com/ufumzy/syncapp-scheduler/releases/tag/v1.0.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## 🚀 Key Features
-- **Background Persistence**: Runs in the system tray with a silent background service.
-- **Per-URL Scheduling**: Set unique schedules (Daily, Weekly, or Interval) for up to 200 different URLs.
-- **Smart Concurrency**: Implements URL-specific locking and parallel threading to ensure syncs never overlap and always run smoothly.
-- **High Resilience**: Built-in OpenSSL support and an automatic retry mechanism (3 attempts) for handling network timeouts or failures.
-- **Sync History**: Tracks the last 100 synchronization events with status codes, durations, and accurate timestamps.
-- **Modern UI**: Sleek, dark-mode dashboard with real-time status updates and status indicators.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ufumzy/syncapp-scheduler/main/renderer/assets/preview.png" alt="SyncApp Screenshot" width="800" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+</p>
 
-## 🛠️ Technology Stack
-- **Frontend**: Electron, Vanilla CSS (Glassmorphism), JavaScript (IPC).
-- **Backend**: Python 3, `requests`, `concurrent.futures` (ThreadPoolExecutor).
-- **Packaging**: `electron-builder` for portable Windows executables.
+## The Problem it Solves
+Managing recurring URL synchronization tasks often requires keeping a browser tab open or setting up complex server-side crontabs. **SyncApp** centralizes this into a single, beautiful desktop app that stays out of your way while ensuring your tasks are executed reliably.
 
+## Key Features
+- **Intelligent Scheduling**: Support for Interval (minutes), Daily (HH:mm), and Weekly (Day HH:mm) syncs for up to 200 URLs.
+- **High Reliability**: Integrated **3-retry mechanism** for network timeouts and connection errors.
+- **SSL Support**: Fixed "SSL module not available" issues by bundling OpenSSL DLLs directly.
+- **Smooth Concurrency**: Multi-threaded Python backend with URL-specific locking to prevent task overlapping.
+- **Modern UI**: Sleek dark-mode dashboard with real-time sync history tracking.
+- **Background Persistence**: Minimizes to system tray and optimized for low resource usage.
 
+## 📦 How to use:
+1. Download the latest `SyncApp 1.0.0.exe` from [Releases](https://github.com/ufumzy/syncapp-scheduler/releases).
+2. Run the executable (Portable - no installation required).
+3. Add your target URLs, set your schedules, and click **Save Configuration**.
 
-## 📦 Problem it Solves
-Managing recurring synchronization tasks (like hitting a webhook, triggering a cron job, or updating a cache via URL) often requires keeping a browser tab open or setting up complex server-side crontabs. SyncApp centralizes this into a single, beautiful desktop app that stays out of your way while ensuring your tasks are executed reliably.
-
-<img width="993" height="761" alt="image" src="https://github.com/user-attachments/assets/6da7c478-46eb-4e34-9b86-5789ccd8b1d6" />
-
-
-<img width="993" height="758" alt="image" src="https://github.com/user-attachments/assets/08f3720b-e026-4da1-be9d-822a7e2e82ab" />
-
-
-## 📝 License
-MIT
+---
+*Developed by ufumzy | Modern Desktop Solutions*
