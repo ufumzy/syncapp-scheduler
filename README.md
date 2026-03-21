@@ -14,6 +14,7 @@ SyncApp is a lightweight, visual desktop application designed to handle backgrou
 - **Frontend**: Electron, Vanilla CSS (Glassmorphism), JavaScript (IPC).
 - **Backend**: Python 3, `requests`, `concurrent.futures` (ThreadPoolExecutor).
 - **Packaging**: `electron-builder` for portable Windows executables.
+<img width="993" height="761" alt="image" src="https://github.com/user-attachments/assets/6da7c478-46eb-4e34-9b86-5789ccd8b1d6" />
 
 ## 📦 Problem it Solves
 Managing recurring synchronization tasks (like hitting a webhook, triggering a cron job, or updating a cache via URL) often requires keeping a browser tab open or setting up complex server-side crontabs. SyncApp centralizes this into a single, beautiful desktop app that stays out of your way while ensuring your tasks are executed reliably.
