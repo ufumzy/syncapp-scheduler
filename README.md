@@ -1,7 +1,6 @@
 # 🚀 SyncApp - Intelligent Background Scheduler
+<img width="993" height="758" alt="image" src="https://github.com/user-attachments/assets/aec205e6-28bc-49d3-a83d-7889cf6d4e2b" />
 
-[![Build Status](https://img.shields.io/badge/Build-v1.0.0-blue.svg)](https://github.com/ufumzy/syncapp-scheduler/releases/tag/v1.0.0)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ufumzy/syncapp-scheduler/main/renderer/assets/preview.png" alt="SyncApp Screenshot" width="800" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
